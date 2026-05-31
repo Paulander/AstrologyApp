@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #070707;
+  color: #f7f2e8;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}
+
+.star-grid {
+  background-image:
+    linear-gradient(rgba(247, 242, 232, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(247, 242, 232, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 50% 0%, rgba(214, 182, 111, 0.18), transparent 44%),
+    linear-gradient(135deg, #070707 0%, #151111 44%, #241421 100%);
+  background-size: 42px 42px, 42px 42px, cover, cover;
+}
+
+.field {
+  @apply w-full rounded-md border border-white/10 bg-white/[0.06] px-3 py-3 text-bone outline-none transition placeholder:text-bone/40 focus:border-brass focus:ring-2 focus:ring-brass/20;
+}
+
+.button-primary {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md bg-brass px-5 py-3 text-sm font-bold uppercase tracking-[0.08em] text-void transition hover:bg-bone disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.button-secondary {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md border border-white/20 bg-white/[0.05] px-5 py-3 text-sm font-bold uppercase tracking-[0.08em] text-bone transition hover:border-brass hover:bg-white/[0.08];
+}
